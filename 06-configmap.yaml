@@ -6,9 +6,9 @@ data:
       - system:bootstrappers
       - system:nodes
       username: system:node:{{EC2PrivateDNSName}}
-  mapUsers: |
-    - userarn: arn:aws:iam::872384639275:user/rajesh
-      username: rajesh
+  # mapUsers: |
+  #   - userarn: arn:aws:iam::872384639275:user/rajesh
+  #     username: rajesh
 kind: ConfigMap
 metadata:
   creationTimestamp: "2026-12-31T05:15:00Z"
