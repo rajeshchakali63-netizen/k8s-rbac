@@ -12,7 +12,7 @@ accessConfig:
   authenticationMode: API_AND_CONFIG_MAP # aws_auth and API
   accessEntries:
     #IAM Role
-    - principalARN: arn:aws:iam::872384639275:role/roboshop-junior
+    - principalARN: arn:aws:iam::872384639275:role/roboshop-eks-trainee
       type: STANDARD # optional Type
       kubernetesGroups: # optional Kubernetes groups
         - roboshop-trainee # groups can used to give permissions via RBAC
